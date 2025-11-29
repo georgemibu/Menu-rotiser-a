@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "nombre": "Pollo Asado",
+    "precio": 12.50,
+    "imagen": "https://i.imgur.com/gC5n86V.jpeg",
+    "destacado": true,
+    "promocion": false,
+    "descuento": 0
+  },
+  {
+    "id": 2,
+    "nombre": "Papas Fritas",
+    "precio": 5.00,
+    "imagen": "https://i.imgur.com/KnS42zM.jpeg",
+    "destacado": false,
+    "promocion": true,
+    "descuento": 10
+  },
+  {
+    "id": 3,
+    "nombre": "Empanada de Carne",
+    "precio": 2.00,
+    "imagen": "https://i.imgur.com/N74DILu.jpeg",
+    "destacado": false,
+    "promocion": false,
+    "descuento": 0
+  },
+  {
+    "id": 4,
+    "nombre": "Ensalada Rusa",
+    "precio": 6.50,
+    "imagen": "https://i.imgur.com/jd5v47z.jpeg",
+    "destacado": true,
+    "promocion": false,
+    "descuento": 0
+  },
+  {
+    "id": 5,
+    "nombre": "Milanesa a la Napolitana",
+    "precio": 15.00,
+    "imagen": "https://i.imgur.com/xO4bV3E.jpeg",
+    "destacado": false,
+    "promocion": true,
+    "descuento": 15
+  },
+  {
+    "id": 6,
+    "nombre": "Botella de Refresco",
+    "precio": 3.00,
+    "imagen": "https://i.imgur.com/5VOoH1R.jpeg",
+    "destacado": false,
+    "promocion": false,
+    "descuento": 0
+  }
+]

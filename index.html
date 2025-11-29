@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rotisería "El Buen Sabor"</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&family=Pacifico&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="main-header">
+        <div class="logo">
+            <h1>Rotisería "El Buen Sabor"</h1>
+        </div>
+        <nav>
+            <a href="#sobre-nosotros">Sobre Nosotros</a>
+            <a href="#todos-los-productos">Menú</a>
+            <a href="#carrito">Mi Pedido</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="hero">
+            <div class="hero-content">
+                <h2>El sabor de casa, directo a tu mesa</h2>
+                <p>Comida casera hecha con amor, lista para que la disfrutes.</p>
+                <a href="#todos-los-productos" class="cta-button">Hacénos tu pedido</a>
+            </div>
+        </section>
+
+        <section id="sobre-nosotros">
+            <h2>Nuestra Historia</h2>
+            <div class="about-content">
+                <img src="https://i.imgur.com/8i2j32s.jpeg" alt="Familia cocinando">
+                <p>Desde 1998, "El Buen Sabor" es una empresa familiar dedicada a traer los sabores más auténticos de la cocina casera a tu hogar. Cada plato que preparamos lleva consigo una tradición de calidad y el cariño que solo una familia puede ofrecer. Nuestros ingredientes son frescos y seleccionados cuidadosamente para garantizar que cada bocado sea una experiencia inolvidable.</p>
+            </div>
+        </section>
+
+        <section id="productos-destacados">
+            <h2>Productos Destacados</h2>
+            <div class="productos-container"></div>
+        </section>
+
+        <section id="promociones">
+            <h2>Promociones Imperdibles</h2>
+            <div class="productos-container"></div>
+        </section>
+
+        <section id="todos-los-productos">
+            <h2>Nuestro Menú Completo</h2>
+            <div class="productos-container"></div>
+        </section>
+
+        <section id="carrito">
+            <h2>Tu Pedido</h2>
+            <ul id="carrito-lista"></ul>
+            <p class="total-text">Total: <span id="carrito-total">$0.00</span></p>
+            <div id="formulario-cliente">
+                <h3>Completa tus datos para finalizar</h3>
+                <input type="text" id="nombre" placeholder="Nombre y Apellido" required>
+                <input type="text" id="direccion" placeholder="Dirección de envío" required>
+                <input type="tel" id="telefono-whatsapp" placeholder="Tu número de WhatsApp" required>
+            </div>
+            <button id="finalizar-compra">Hacer Pedido por WhatsApp</button>
+        </section>
+    </main>
+
+    <!-- Modal -->
+    <div id="modal" class="modal-overlay" style="display: none;">
+        <div class="modal-content">
+            <h3 id="modal-title"></h3>
+            <p id="modal-message"></p>
+            <div id="modal-buttons" class="modal-buttons">
+                <!-- Buttons will be added here by JS -->
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 Rotisería "El Buen Sabor". Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
